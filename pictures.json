@@ -1,0 +1,30 @@
+{
+ "who": [
+  {
+   "name": "owl-slender",
+   "the": "the owl",
+   "it": "She",
+   "source": "hyper3d",
+   "neck": true
+  },
+  {
+   "name": "fig-guitar",
+   "the": "the guitar",
+   "source": "hyper3d",
+   "neck": true
+  },
+  {
+   "name": "owl-proud",
+   "the": "the proud owl",
+   "it": "She",
+   "source": "hyper3d",
+   "neck": false
+  }
+ ],
+ "files": {
+  "bird-a": "a24639f980cb2933",
+  "fig-guitar": "f2f86027b0e85741",
+  "owl-proud": "b3f2f3bbc0afc70c",
+  "owl-slender": "5e73b927a9da94d4"
+ }
+}
