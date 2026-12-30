@@ -1,0 +1,700 @@
+{
+ "cast": {
+  "owl": [
+   "owl-slender",
+   "owl-standin"
+  ],
+  "bird": [
+   "bird-a",
+   "swan-standin"
+  ],
+  "shelf": [
+   [
+    "fig-guitar"
+   ],
+   [
+    "fig-pear"
+   ],
+   [
+    "fig-giraffe"
+   ],
+   [
+    "fig-teapot"
+   ],
+   [
+    "fig-hourglass"
+   ],
+   [
+    "fig-ostrich"
+   ],
+   [
+    "fig-bottle"
+   ],
+   [
+    "fig-snowman"
+   ],
+   [
+    "fig-queen"
+   ]
+  ],
+  "owls": [
+   [
+    "owl-proud"
+   ],
+   [
+    "owl-slender"
+   ],
+   [
+    "owl-sleepy"
+   ],
+   [
+    "owl-stout"
+   ],
+   [
+    "owl-royal"
+   ],
+   [
+    "owl-fluffy"
+   ]
+  ]
+ },
+ "proof": [
+  "owl-slender",
+  "fig-guitar",
+  "owl-proud"
+ ],
+ "tried": {
+  "hyper3d": {
+   "all": 17,
+   "neck": 16
+  }
+ },
+ "tool": "Rodin Gen-2.5, High",
+ "asked": [
+  {
+   "times": 6,
+   "sentence": "…, hand carved and painted as one solid wooden folk toy with a matte surface, standing upright on flat orange feet, with a big round head on a bare upright neck that is much thinner than the head and painted with vertical red and cream stripes, with big round dark eyes, folded wings and a short tail, seen from the front on a plain grey background, without a base.",
+   "words": [
+    "A proud owl",
+    "A slender owl",
+    "A sleepy owl",
+    "A stout owl",
+    "A royal owl",
+    "A fluffy owl"
+   ]
+  },
+  {
+   "times": 9,
+   "sentence": "…, hand carved and painted as one solid wooden folk toy with a matte surface, standing upright on its own, painted in cream, brick red and dark blue, seen from the front on a plain grey background, without a base.",
+   "words": [
+    "A guitar",
+    "A pear",
+    "A giraffe",
+    "A teapot",
+    "An hourglass",
+    "An ostrich",
+    "A bottle",
+    "A snowman",
+    "A chess queen"
+   ]
+  }
+ ],
+ "owl-standin": {
+  "file": "owl-standin.glb",
+  "lite": "owl-standin-lite.glb",
+  "source": "code",
+  "yaw": 0,
+  "height": 0.5466,
+  "grain": 1,
+  "eyes": {
+   "x": 0.05,
+   "y": 0.436,
+   "z": 0.0785,
+   "r": 0.0285,
+   "out": 0.1
+  },
+  "the": "the owl",
+  "it": "She",
+  "neckok": true
+ },
+ "swan-standin": {
+  "file": "swan-standin.glb",
+  "lite": "swan-standin-lite.glb",
+  "source": "code",
+  "yaw": 0,
+  "height": 0.303,
+  "grain": 1,
+  "the": "the swan",
+  "it": "It",
+  "neckok": true
+ },
+ "owl-slender": {
+  "file": "owl-slender.glb",
+  "lite": "owl-slender-lite.glb",
+  "shelf": "owl-slender-polica.glb",
+  "shelflite": "owl-slender-polica-lite.glb",
+  "source": "hyper3d",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.57,
+  "grain": 0,
+  "eyes": {
+   "x": 0.0665,
+   "y": 0.4628,
+   "z": 0.1062,
+   "r": 0.0315,
+   "out": 0.1,
+   "dx": 0.0028,
+   "lid": "#b03a30"
+  },
+  "the": "the owl",
+  "it": "She",
+  "asked": "a slender owl",
+  "neckok": true,
+  "tri": [
+   60000,
+   60000,
+   38000
+  ],
+  "wings": [
+   [
+    [
+     0.46,
+     0.05,
+     0.04
+    ],
+    [
+     0.15,
+     0.018,
+     0.018
+    ],
+    [
+     0.88,
+     0.74,
+     0.52
+    ]
+   ],
+   [
+    [
+     0.58,
+     0.075,
+     0.05
+    ],
+    [
+     0.18,
+     0.022,
+     0.02
+    ],
+    [
+     0.86,
+     0.62,
+     0.38
+    ]
+   ]
+  ],
+  "role": "the slender owl",
+  "part": true,
+  "proof": 0.57
+ },
+ "bird-a": {
+  "file": "bird-a.glb",
+  "lite": "bird-a-lite.glb",
+  "source": "hyper3d",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.303,
+  "grain": 0,
+  "the": "the goose",
+  "it": "It",
+  "neckok": true,
+  "tri": [
+   60000,
+   26000,
+   7000
+  ],
+  "how": "text to 3D. A long bare neck was part of the request"
+ },
+ "owl-proud": {
+  "shelf": "owl-proud-polica.glb",
+  "shelflite": "owl-proud-polica-lite.glb",
+  "source": "hyper3d",
+  "yaw": 0,
+  "height": 0.57,
+  "grain": 0,
+  "eyes": {
+   "x": 0.0661,
+   "y": 0.443,
+   "z": 0.1632,
+   "r": 0.0355,
+   "out": 0.1,
+   "dx": 0.0006,
+   "lid": "#b03a30"
+  },
+  "the": "the owl",
+  "it": "She",
+  "asked": "a proud owl",
+  "neckok": false,
+  "tri": [
+   60000,
+   16000,
+   6000
+  ],
+  "wings": [
+   [
+    [
+     0.46,
+     0.05,
+     0.04
+    ],
+    [
+     0.15,
+     0.018,
+     0.018
+    ],
+    [
+     0.88,
+     0.74,
+     0.52
+    ]
+   ],
+   [
+    [
+     0.58,
+     0.075,
+     0.05
+    ],
+    [
+     0.18,
+     0.022,
+     0.02
+    ],
+    [
+     0.86,
+     0.62,
+     0.38
+    ]
+   ]
+  ],
+  "role": "the proud owl",
+  "proof": 0.57
+ },
+ "owl-sleepy": {
+  "file": "owl-sleepy.glb",
+  "lite": "owl-sleepy-lite.glb",
+  "shelf": "owl-sleepy-polica.glb",
+  "shelflite": "owl-sleepy-polica-lite.glb",
+  "source": "hyper3d",
+  "yaw": 0,
+  "height": 0.57,
+  "grain": 0,
+  "eyes": {
+   "x": 0.0784,
+   "y": 0.447,
+   "z": 0.0914,
+   "r": 0.034,
+   "out": 0.1,
+   "dx": -0.0046,
+   "lid": "#b03a30"
+  },
+  "the": "the owl",
+  "it": "She",
+  "asked": "a sleepy owl",
+  "neckok": true,
+  "tri": [
+   60000,
+   60000,
+   38000
+  ],
+  "wings": [
+   [
+    [
+     0.46,
+     0.05,
+     0.04
+    ],
+    [
+     0.15,
+     0.018,
+     0.018
+    ],
+    [
+     0.88,
+     0.74,
+     0.52
+    ]
+   ],
+   [
+    [
+     0.58,
+     0.075,
+     0.05
+    ],
+    [
+     0.18,
+     0.022,
+     0.02
+    ],
+    [
+     0.86,
+     0.62,
+     0.38
+    ]
+   ]
+  ],
+  "role": "the sleepy owl",
+  "part": true
+ },
+ "owl-stout": {
+  "file": "owl-stout.glb",
+  "lite": "owl-stout-lite.glb",
+  "shelf": "owl-stout-polica.glb",
+  "shelflite": "owl-stout-polica-lite.glb",
+  "source": "hyper3d",
+  "yaw": 0,
+  "height": 0.57,
+  "grain": 0,
+  "eyes": {
+   "x": 0.0625,
+   "y": 0.4766,
+   "z": 0.0873,
+   "r": 0.0315,
+   "out": 0.1,
+   "dx": -0.004,
+   "lid": "#b03a30"
+  },
+  "the": "the owl",
+  "it": "She",
+  "asked": "a stout owl",
+  "neckok": true,
+  "tri": [
+   60000,
+   60000,
+   38000
+  ],
+  "wings": [
+   [
+    [
+     0.46,
+     0.05,
+     0.04
+    ],
+    [
+     0.15,
+     0.018,
+     0.018
+    ],
+    [
+     0.88,
+     0.74,
+     0.52
+    ]
+   ],
+   [
+    [
+     0.58,
+     0.075,
+     0.05
+    ],
+    [
+     0.18,
+     0.022,
+     0.02
+    ],
+    [
+     0.86,
+     0.62,
+     0.38
+    ]
+   ]
+  ],
+  "role": "the stout owl",
+  "part": true
+ },
+ "owl-royal": {
+  "file": "owl-royal.glb",
+  "lite": "owl-royal-lite.glb",
+  "shelf": "owl-royal-polica.glb",
+  "shelflite": "owl-royal-polica-lite.glb",
+  "source": "hyper3d",
+  "yaw": 0,
+  "height": 0.57,
+  "grain": 0,
+  "eyes": {
+   "x": 0.0718,
+   "y": 0.4646,
+   "z": 0.1653,
+   "r": 0.0395,
+   "out": 0.1,
+   "dx": 0.0018,
+   "lid": "#b03a30"
+  },
+  "the": "the owl",
+  "it": "She",
+  "asked": "a royal owl",
+  "neckok": true,
+  "tri": [
+   60000,
+   60000,
+   38000
+  ],
+  "wings": [
+   [
+    [
+     0.46,
+     0.05,
+     0.04
+    ],
+    [
+     0.15,
+     0.018,
+     0.018
+    ],
+    [
+     0.88,
+     0.74,
+     0.52
+    ]
+   ],
+   [
+    [
+     0.58,
+     0.075,
+     0.05
+    ],
+    [
+     0.18,
+     0.022,
+     0.02
+    ],
+    [
+     0.86,
+     0.62,
+     0.38
+    ]
+   ]
+  ],
+  "role": "the royal owl",
+  "part": true
+ },
+ "owl-fluffy": {
+  "file": "owl-fluffy.glb",
+  "lite": "owl-fluffy-lite.glb",
+  "shelf": "owl-fluffy-polica.glb",
+  "shelflite": "owl-fluffy-polica-lite.glb",
+  "source": "hyper3d",
+  "yaw": 0,
+  "height": 0.57,
+  "grain": 0,
+  "eyes": {
+   "x": 0.0807,
+   "y": 0.4356,
+   "z": 0.0947,
+   "r": 0.034,
+   "out": 0.1,
+   "dx": -0.0004,
+   "lid": "#b03a30"
+  },
+  "the": "the owl",
+  "it": "She",
+  "asked": "a fluffy owl",
+  "neckok": true,
+  "tri": [
+   60000,
+   60000,
+   38000
+  ],
+  "wings": [
+   [
+    [
+     0.46,
+     0.05,
+     0.04
+    ],
+    [
+     0.15,
+     0.018,
+     0.018
+    ],
+    [
+     0.88,
+     0.74,
+     0.52
+    ]
+   ],
+   [
+    [
+     0.58,
+     0.075,
+     0.05
+    ],
+    [
+     0.18,
+     0.022,
+     0.02
+    ],
+    [
+     0.86,
+     0.62,
+     0.38
+    ]
+   ]
+  ],
+  "role": "the fluffy owl",
+  "part": true
+ },
+ "fig-guitar": {
+  "file": "fig-guitar.glb",
+  "lite": "fig-guitar-lite.glb",
+  "source": "hyper3d",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.303,
+  "grain": 0,
+  "the": "the guitar",
+  "asked": "a guitar",
+  "neckok": true,
+  "tri": [
+   60000,
+   20000,
+   7000
+  ],
+  "proof": 0.57
+ },
+ "fig-pear": {
+  "file": "fig-pear.glb",
+  "lite": "fig-pear-lite.glb",
+  "source": "hyper3d",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.303,
+  "grain": 0,
+  "the": "the pear",
+  "asked": "a pear",
+  "neckok": true,
+  "tri": [
+   60000,
+   19998,
+   7000
+  ]
+ },
+ "fig-giraffe": {
+  "file": "fig-giraffe.glb",
+  "lite": "fig-giraffe-lite.glb",
+  "source": "hyper3d",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.303,
+  "grain": 0,
+  "the": "the giraffe",
+  "asked": "a giraffe",
+  "neckok": true,
+  "tri": [
+   60000,
+   20000,
+   7000
+  ]
+ },
+ "fig-teapot": {
+  "file": "fig-teapot.glb",
+  "lite": "fig-teapot-lite.glb",
+  "source": "hyper3d",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.303,
+  "grain": 0,
+  "the": "the teapot",
+  "asked": "a teapot",
+  "neckok": true,
+  "tri": [
+   60000,
+   20000,
+   7000
+  ]
+ },
+ "fig-hourglass": {
+  "file": "fig-hourglass.glb",
+  "lite": "fig-hourglass-lite.glb",
+  "source": "hyper3d",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.303,
+  "grain": 0,
+  "the": "the hourglass",
+  "asked": "an hourglass",
+  "neckok": true,
+  "tri": [
+   60000,
+   20000,
+   7000
+  ]
+ },
+ "fig-ostrich": {
+  "file": "fig-ostrich.glb",
+  "lite": "fig-ostrich-lite.glb",
+  "source": "hyper3d",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.303,
+  "grain": 0,
+  "the": "the ostrich",
+  "asked": "an ostrich",
+  "neckok": true,
+  "tri": [
+   60000,
+   20000,
+   7000
+  ]
+ },
+ "fig-bottle": {
+  "file": "fig-bottle.glb",
+  "lite": "fig-bottle-lite.glb",
+  "source": "hyper3d",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.303,
+  "grain": 0,
+  "the": "the bottle",
+  "asked": "a bottle",
+  "neckok": true,
+  "tri": [
+   60000,
+   20000,
+   7000
+  ]
+ },
+ "fig-snowman": {
+  "file": "fig-snowman.glb",
+  "lite": "fig-snowman-lite.glb",
+  "source": "hyper3d",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.303,
+  "grain": 0,
+  "the": "the snowman",
+  "neckok": true,
+  "tri": [
+   60000,
+   20000,
+   7000
+  ],
+  "how": "text to 3D, asked for twice. Winding pulled the thin arms of the first one into wires, so the second request also asked for a top hat, arms flat against the belly and a slim neck"
+ },
+ "fig-queen": {
+  "file": "fig-queen.glb",
+  "lite": "fig-queen-lite.glb",
+  "source": "hyper3d",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.303,
+  "grain": 0,
+  "the": "the chess queen",
+  "it": "She",
+  "asked": "a chess queen",
+  "neckok": true,
+  "tri": [
+   60000,
+   20000,
+   7000
+  ]
+ }
+}
